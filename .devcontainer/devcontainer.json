@@ -1,6 +1,6 @@
 {
   "name": "multi",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
   "customizations": {
     "codespaces": {
       "repositories": {
