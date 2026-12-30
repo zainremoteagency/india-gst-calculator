@@ -2,7 +2,7 @@
 
 A fast, client-side **India GST Calculator** built with React, TypeScript, Vite, and Tailwind CSS. Designed with a deep navy and emerald fintech aesthetic, instant Indian Rupee (`en-IN`) formatting, and full support for **GST 2.0** tax slabs (`0%`, `5%`, `12%`, `18%`, `28%`, `40%`, plus custom rates).
 
-- **Live URL:** https://india-gst-calculator.pages.dev/
+- **Live URL (live 300x250 ads, premium gold/navy branding, Cloudflare auto-deploy connected):** https://india-gst-calculator.pages.dev/
 - **GitHub Repository:** `zainremoteagency/india-gst-calculator`
 - **Contact:** `nexusempire48@gmail.com`
 
