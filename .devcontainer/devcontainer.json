@@ -1,0 +1,75 @@
+{
+  "name": "multi",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "zainremoteagency/usa-paycheck-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/usa-mortgage-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/hourly-to-salary-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/usa-student-loan-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/usa-overtime-pay-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/usa-retirement-401k-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/usa-sales-tax-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-income-tax-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-sip-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-salary-in-hand-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-fd-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-electricity-bill-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        },
+        "zainremoteagency/india-emi-calculator": {
+          "permissions": {
+            "contents": "write"
+          }
+        }
+      }
+    }
+  }
+}
