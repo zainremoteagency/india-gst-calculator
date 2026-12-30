@@ -1,0 +1,6 @@
+{
+  "name": "GSTCalc India - India GST Calculator",
+  "description": "Free India GST Calculator (2026) with Add & Remove GST modes, CGST/SGST/IGST breakdown, GST 2.0 slab reference (0% to 40%), and printable invoice summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
